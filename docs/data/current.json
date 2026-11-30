@@ -1,16 +1,16 @@
 {
- "updated": "2026-11-30T11:38:53+09:00",
+ "updated": "2026-11-30T22:22:36+09:00",
  "mode": "live",
  "sources": {
   "메가박스": {
    "ok": true,
-   "count": 735,
-   "checked": "2026-11-30T11:38:53+09:00"
+   "count": 781,
+   "checked": "2026-11-30T22:22:36+09:00"
   },
   "CGV": {
    "ok": false,
    "error": "HTTPError: 403 Client Error: Forbidden for url: https://cgv.co.kr/api/v1/content/event/saprm/saprm/searchSaprmEvtListForPage?coCd=A420&startRow=0&listCount=50",
-   "checked": "2026-11-30T11:38:53+09:00"
+   "checked": "2026-11-30T22:22:36+09:00"
   }
  },
  "items": [
@@ -360,9 +360,9 @@
    "goods": "오리지널 티켓 Re.44",
    "theater": "대전신세계아트앤사이언스",
    "region": "대전/충청/세종",
-   "status": "준비중",
+   "status": "보유",
    "link": "https://www.megabox.co.kr/event/detail?eventNo=21776",
-   "since": "2026-11-28T16:35:19+09:00"
+   "since": "2026-11-30T22:22:36+09:00"
   },
   {
    "chain": "메가박스",
@@ -393,6 +393,16 @@
    "status": "보유",
    "link": "https://www.megabox.co.kr/event/detail?eventNo=21776",
    "since": "2026-11-28T00:31:13+09:00"
+  },
+  {
+   "chain": "메가박스",
+   "event": "천년여우",
+   "goods": "오리지널 티켓 Re.44",
+   "theater": "세종나성",
+   "region": "대전/충청/세종",
+   "status": "준비중",
+   "link": "https://www.megabox.co.kr/event/detail?eventNo=21776",
+   "since": "2026-11-30T22:22:36+09:00"
   },
   {
    "chain": "메가박스",
@@ -623,6 +633,16 @@
    "status": "보유",
    "link": "https://www.megabox.co.kr/event/detail?eventNo=21776",
    "since": "2026-11-28T00:31:13+09:00"
+  },
+  {
+   "chain": "메가박스",
+   "event": "천년여우",
+   "goods": "오리지널 티켓 Re.44",
+   "theater": "첨단",
+   "region": "광주/전라",
+   "status": "보유",
+   "link": "https://www.megabox.co.kr/event/detail?eventNo=21776",
+   "since": "2026-11-30T22:22:36+09:00"
   },
   {
    "chain": "메가박스",
@@ -1860,9 +1880,9 @@
    "goods": "오리지널 티켓 No.192",
    "theater": "상암월드컵경기장",
    "region": "서울",
-   "status": "보유",
+   "status": "소량",
    "link": "https://www.megabox.co.kr/event/detail?eventNo=21713",
-   "since": "2026-11-21T01:03:34+09:00"
+   "since": "2026-11-30T22:22:36+09:00"
   },
   {
    "chain": "메가박스",
@@ -2750,9 +2770,9 @@
    "goods": "오리지널 티켓북 포스터",
    "theater": "코엑스",
    "region": "서울",
-   "status": "보유",
+   "status": "소량",
    "link": "https://www.megabox.co.kr/event/detail?eventNo=21700",
-   "since": "2026-11-25T03:49:58+09:00"
+   "since": "2026-11-30T22:22:36+09:00"
   },
   {
    "chain": "메가박스",
@@ -3020,9 +3040,9 @@
    "goods": "오리지널 티켓북 포스터",
    "theater": "사상",
    "region": "부산/대구/경상",
-   "status": "소량",
+   "status": "소진",
    "link": "https://www.megabox.co.kr/event/detail?eventNo=21700",
-   "since": "2026-11-29T01:22:56+09:00"
+   "since": "2026-11-30T22:22:36+09:00"
   },
   {
    "chain": "메가박스",
@@ -3300,9 +3320,9 @@
    "goods": "돌비 포스터",
    "theater": "하남스타필드",
    "region": "경기",
-   "status": "소량",
+   "status": "소진",
    "link": "https://www.megabox.co.kr/event/detail?eventNo=21695",
-   "since": "2026-11-29T21:29:34+09:00"
+   "since": "2026-11-30T22:22:36+09:00"
   },
   {
    "chain": "메가박스",
@@ -3870,9 +3890,9 @@
    "goods": "오리지널 티켓 No.191",
    "theater": "세종(조치원)",
    "region": "대전/충청/세종",
-   "status": "보유",
+   "status": "소량",
    "link": "https://www.megabox.co.kr/event/detail?eventNo=21648",
-   "since": "2026-11-17T18:05:07+09:00"
+   "since": "2026-11-30T22:22:36+09:00"
   },
   {
    "chain": "메가박스",
@@ -3880,9 +3900,9 @@
    "goods": "오리지널 티켓 No.191",
    "theater": "세종나성",
    "region": "대전/충청/세종",
-   "status": "보유",
+   "status": "소량",
    "link": "https://www.megabox.co.kr/event/detail?eventNo=21648",
-   "since": "2026-11-14T18:21:07+09:00"
+   "since": "2026-11-30T22:22:36+09:00"
   },
   {
    "chain": "메가박스",
@@ -4536,6 +4556,436 @@
   },
   {
    "chain": "메가박스",
+   "event": "[2026 NT Live] 더 피프스 스텝 기념 포스터 엽서 증정 이벤트",
+   "goods": "굿즈",
+   "theater": "더부티크목동현대백화점",
+   "region": "서울",
+   "status": "준비중",
+   "link": "https://www.megabox.co.kr/event/detail?eventNo=21785",
+   "since": "2026-11-30T22:22:36+09:00"
+  },
+  {
+   "chain": "메가박스",
+   "event": "[2026 NT Live] 더 피프스 스텝 기념 포스터 엽서 증정 이벤트",
+   "goods": "굿즈",
+   "theater": "센트럴",
+   "region": "서울",
+   "status": "보유",
+   "link": "https://www.megabox.co.kr/event/detail?eventNo=21785",
+   "since": "2026-11-30T22:22:36+09:00"
+  },
+  {
+   "chain": "메가박스",
+   "event": "[2026 NT Live] 더 피프스 스텝 기념 포스터 엽서 증정 이벤트",
+   "goods": "굿즈",
+   "theater": "분당",
+   "region": "경기",
+   "status": "준비중",
+   "link": "https://www.megabox.co.kr/event/detail?eventNo=21785",
+   "since": "2026-11-30T22:22:36+09:00"
+  },
+  {
+   "chain": "메가박스",
+   "event": "[2026 NT Live] 더 피프스 스텝 기념 포스터 엽서 증정 이벤트",
+   "goods": "굿즈",
+   "theater": "하남스타필드",
+   "region": "경기",
+   "status": "보유",
+   "link": "https://www.megabox.co.kr/event/detail?eventNo=21785",
+   "since": "2026-11-30T22:22:36+09:00"
+  },
+  {
+   "chain": "메가박스",
+   "event": "[2026 NT Live] 더 피프스 스텝 기념 포스터 엽서 증정 이벤트",
+   "goods": "굿즈",
+   "theater": "대구이시아",
+   "region": "부산/대구/경상",
+   "status": "보유",
+   "link": "https://www.megabox.co.kr/event/detail?eventNo=21785",
+   "since": "2026-11-30T22:22:36+09:00"
+  },
+  {
+   "chain": "메가박스",
+   "event": "내일의 민재",
+   "goods": "개봉 1주차 주중 현장",
+   "theater": "군자",
+   "region": "서울",
+   "status": "준비중",
+   "link": "https://www.megabox.co.kr/event/detail?eventNo=21787",
+   "since": "2026-11-30T22:22:36+09:00"
+  },
+  {
+   "chain": "메가박스",
+   "event": "내일의 민재",
+   "goods": "개봉 1주차 주중 현장",
+   "theater": "코엑스",
+   "region": "서울",
+   "status": "준비중",
+   "link": "https://www.megabox.co.kr/event/detail?eventNo=21787",
+   "since": "2026-11-30T22:22:36+09:00"
+  },
+  {
+   "chain": "메가박스",
+   "event": "내일의 민재",
+   "goods": "개봉 1주차 주중 현장",
+   "theater": "인천논현",
+   "region": "인천",
+   "status": "보유",
+   "link": "https://www.megabox.co.kr/event/detail?eventNo=21787",
+   "since": "2026-11-30T22:22:36+09:00"
+  },
+  {
+   "chain": "메가박스",
+   "event": "내일의 민재",
+   "goods": "개봉 1주차 주중 현장",
+   "theater": "충주연수",
+   "region": "대전/충청/세종",
+   "status": "보유",
+   "link": "https://www.megabox.co.kr/event/detail?eventNo=21787",
+   "since": "2026-11-30T22:22:36+09:00"
+  },
+  {
+   "chain": "메가박스",
+   "event": "내일의 민재",
+   "goods": "개봉 1주차 주중 현장",
+   "theater": "대구세븐밸리(칠곡)",
+   "region": "부산/대구/경상",
+   "status": "준비중",
+   "link": "https://www.megabox.co.kr/event/detail?eventNo=21787",
+   "since": "2026-11-30T22:22:36+09:00"
+  },
+  {
+   "chain": "메가박스",
+   "event": "내일의 민재",
+   "goods": "개봉 1주차 주중 현장",
+   "theater": "대구프리미엄만경관",
+   "region": "부산/대구/경상",
+   "status": "보유",
+   "link": "https://www.megabox.co.kr/event/detail?eventNo=21787",
+   "since": "2026-11-30T22:22:36+09:00"
+  },
+  {
+   "chain": "메가박스",
+   "event": "헥스: 마녀왕국",
+   "goods": "개봉 2주차 주중 현장",
+   "theater": "강남",
+   "region": "서울",
+   "status": "보유",
+   "link": "https://www.megabox.co.kr/event/detail?eventNo=21783",
+   "since": "2026-11-30T22:22:36+09:00"
+  },
+  {
+   "chain": "메가박스",
+   "event": "헥스: 마녀왕국",
+   "goods": "개봉 2주차 주중 현장",
+   "theater": "구의이스트폴",
+   "region": "서울",
+   "status": "준비중",
+   "link": "https://www.megabox.co.kr/event/detail?eventNo=21783",
+   "since": "2026-11-30T22:22:36+09:00"
+  },
+  {
+   "chain": "메가박스",
+   "event": "헥스: 마녀왕국",
+   "goods": "개봉 2주차 주중 현장",
+   "theater": "더부티크목동현대백화점",
+   "region": "서울",
+   "status": "보유",
+   "link": "https://www.megabox.co.kr/event/detail?eventNo=21783",
+   "since": "2026-11-30T22:22:36+09:00"
+  },
+  {
+   "chain": "메가박스",
+   "event": "헥스: 마녀왕국",
+   "goods": "개봉 2주차 주중 현장",
+   "theater": "목동",
+   "region": "서울",
+   "status": "보유",
+   "link": "https://www.megabox.co.kr/event/detail?eventNo=21783",
+   "since": "2026-11-30T22:22:36+09:00"
+  },
+  {
+   "chain": "메가박스",
+   "event": "헥스: 마녀왕국",
+   "goods": "개봉 2주차 주중 현장",
+   "theater": "센트럴",
+   "region": "서울",
+   "status": "보유",
+   "link": "https://www.megabox.co.kr/event/detail?eventNo=21783",
+   "since": "2026-11-30T22:22:36+09:00"
+  },
+  {
+   "chain": "메가박스",
+   "event": "헥스: 마녀왕국",
+   "goods": "개봉 2주차 주중 현장",
+   "theater": "코엑스",
+   "region": "서울",
+   "status": "준비중",
+   "link": "https://www.megabox.co.kr/event/detail?eventNo=21783",
+   "since": "2026-11-30T22:22:36+09:00"
+  },
+  {
+   "chain": "메가박스",
+   "event": "헥스: 마녀왕국",
+   "goods": "개봉 2주차 주중 현장",
+   "theater": "고양스타필드",
+   "region": "경기",
+   "status": "보유",
+   "link": "https://www.megabox.co.kr/event/detail?eventNo=21783",
+   "since": "2026-11-30T22:22:36+09:00"
+  },
+  {
+   "chain": "메가박스",
+   "event": "헥스: 마녀왕국",
+   "goods": "개봉 2주차 주중 현장",
+   "theater": "금정AK플라자",
+   "region": "경기",
+   "status": "보유",
+   "link": "https://www.megabox.co.kr/event/detail?eventNo=21783",
+   "since": "2026-11-30T22:22:36+09:00"
+  },
+  {
+   "chain": "메가박스",
+   "event": "헥스: 마녀왕국",
+   "goods": "개봉 2주차 주중 현장",
+   "theater": "김포한강신도시",
+   "region": "경기",
+   "status": "보유",
+   "link": "https://www.megabox.co.kr/event/detail?eventNo=21783",
+   "since": "2026-11-30T22:22:36+09:00"
+  },
+  {
+   "chain": "메가박스",
+   "event": "헥스: 마녀왕국",
+   "goods": "개봉 2주차 주중 현장",
+   "theater": "부천스타필드시티",
+   "region": "경기",
+   "status": "준비중",
+   "link": "https://www.megabox.co.kr/event/detail?eventNo=21783",
+   "since": "2026-11-30T22:22:36+09:00"
+  },
+  {
+   "chain": "메가박스",
+   "event": "헥스: 마녀왕국",
+   "goods": "개봉 2주차 주중 현장",
+   "theater": "분당",
+   "region": "경기",
+   "status": "준비중",
+   "link": "https://www.megabox.co.kr/event/detail?eventNo=21783",
+   "since": "2026-11-30T22:22:36+09:00"
+  },
+  {
+   "chain": "메가박스",
+   "event": "헥스: 마녀왕국",
+   "goods": "개봉 2주차 주중 현장",
+   "theater": "수원AK플라자(수원역)",
+   "region": "경기",
+   "status": "보유",
+   "link": "https://www.megabox.co.kr/event/detail?eventNo=21783",
+   "since": "2026-11-30T22:22:36+09:00"
+  },
+  {
+   "chain": "메가박스",
+   "event": "헥스: 마녀왕국",
+   "goods": "개봉 2주차 주중 현장",
+   "theater": "수원인계",
+   "region": "경기",
+   "status": "보유",
+   "link": "https://www.megabox.co.kr/event/detail?eventNo=21783",
+   "since": "2026-11-30T22:22:36+09:00"
+  },
+  {
+   "chain": "메가박스",
+   "event": "헥스: 마녀왕국",
+   "goods": "개봉 2주차 주중 현장",
+   "theater": "안성스타필드",
+   "region": "경기",
+   "status": "보유",
+   "link": "https://www.megabox.co.kr/event/detail?eventNo=21783",
+   "since": "2026-11-30T22:22:36+09:00"
+  },
+  {
+   "chain": "메가박스",
+   "event": "헥스: 마녀왕국",
+   "goods": "개봉 2주차 주중 현장",
+   "theater": "킨텍스",
+   "region": "경기",
+   "status": "보유",
+   "link": "https://www.megabox.co.kr/event/detail?eventNo=21783",
+   "since": "2026-11-30T22:22:36+09:00"
+  },
+  {
+   "chain": "메가박스",
+   "event": "헥스: 마녀왕국",
+   "goods": "개봉 2주차 주중 현장",
+   "theater": "하남스타필드",
+   "region": "경기",
+   "status": "보유",
+   "link": "https://www.megabox.co.kr/event/detail?eventNo=21783",
+   "since": "2026-11-30T22:22:36+09:00"
+  },
+  {
+   "chain": "메가박스",
+   "event": "헥스: 마녀왕국",
+   "goods": "개봉 2주차 주중 현장",
+   "theater": "송도(트리플스트리트)",
+   "region": "인천",
+   "status": "준비중",
+   "link": "https://www.megabox.co.kr/event/detail?eventNo=21783",
+   "since": "2026-11-30T22:22:36+09:00"
+  },
+  {
+   "chain": "메가박스",
+   "event": "헥스: 마녀왕국",
+   "goods": "개봉 2주차 주중 현장",
+   "theater": "대전신세계아트앤사이언스",
+   "region": "대전/충청/세종",
+   "status": "준비중",
+   "link": "https://www.megabox.co.kr/event/detail?eventNo=21783",
+   "since": "2026-11-30T22:22:36+09:00"
+  },
+  {
+   "chain": "메가박스",
+   "event": "헥스: 마녀왕국",
+   "goods": "개봉 2주차 주중 현장",
+   "theater": "대전현대프리미엄아울렛",
+   "region": "대전/충청/세종",
+   "status": "보유",
+   "link": "https://www.megabox.co.kr/event/detail?eventNo=21783",
+   "since": "2026-11-30T22:22:36+09:00"
+  },
+  {
+   "chain": "메가박스",
+   "event": "헥스: 마녀왕국",
+   "goods": "개봉 2주차 주중 현장",
+   "theater": "세종나성",
+   "region": "대전/충청/세종",
+   "status": "준비중",
+   "link": "https://www.megabox.co.kr/event/detail?eventNo=21783",
+   "since": "2026-11-30T22:22:36+09:00"
+  },
+  {
+   "chain": "메가박스",
+   "event": "헥스: 마녀왕국",
+   "goods": "개봉 2주차 주중 현장",
+   "theater": "대구신세계(동대구)",
+   "region": "부산/대구/경상",
+   "status": "보유",
+   "link": "https://www.megabox.co.kr/event/detail?eventNo=21783",
+   "since": "2026-11-30T22:22:36+09:00"
+  },
+  {
+   "chain": "메가박스",
+   "event": "헥스: 마녀왕국",
+   "goods": "개봉 2주차 주중 현장",
+   "theater": "대구이시아",
+   "region": "부산/대구/경상",
+   "status": "보유",
+   "link": "https://www.megabox.co.kr/event/detail?eventNo=21783",
+   "since": "2026-11-30T22:22:36+09:00"
+  },
+  {
+   "chain": "메가박스",
+   "event": "헥스: 마녀왕국",
+   "goods": "개봉 2주차 주중 현장",
+   "theater": "사상",
+   "region": "부산/대구/경상",
+   "status": "보유",
+   "link": "https://www.megabox.co.kr/event/detail?eventNo=21783",
+   "since": "2026-11-30T22:22:36+09:00"
+  },
+  {
+   "chain": "메가박스",
+   "event": "라라랜드",
+   "goods": "개봉 4주차 주중 현장",
+   "theater": "구의이스트폴",
+   "region": "서울",
+   "status": "준비중",
+   "link": "https://www.megabox.co.kr/event/detail?eventNo=21782",
+   "since": "2026-11-30T22:22:36+09:00"
+  },
+  {
+   "chain": "메가박스",
+   "event": "라라랜드",
+   "goods": "개봉 4주차 주중 현장",
+   "theater": "더부티크목동현대백화점",
+   "region": "서울",
+   "status": "보유",
+   "link": "https://www.megabox.co.kr/event/detail?eventNo=21782",
+   "since": "2026-11-30T22:22:36+09:00"
+  },
+  {
+   "chain": "메가박스",
+   "event": "라라랜드",
+   "goods": "개봉 4주차 주중 현장",
+   "theater": "목동",
+   "region": "서울",
+   "status": "보유",
+   "link": "https://www.megabox.co.kr/event/detail?eventNo=21782",
+   "since": "2026-11-30T22:22:36+09:00"
+  },
+  {
+   "chain": "메가박스",
+   "event": "라라랜드",
+   "goods": "개봉 4주차 주중 현장",
+   "theater": "코엑스",
+   "region": "서울",
+   "status": "준비중",
+   "link": "https://www.megabox.co.kr/event/detail?eventNo=21782",
+   "since": "2026-11-30T22:22:36+09:00"
+  },
+  {
+   "chain": "메가박스",
+   "event": "라라랜드",
+   "goods": "개봉 4주차 주중 현장",
+   "theater": "홍대(아니메)",
+   "region": "서울",
+   "status": "준비중",
+   "link": "https://www.megabox.co.kr/event/detail?eventNo=21782",
+   "since": "2026-11-30T22:22:36+09:00"
+  },
+  {
+   "chain": "메가박스",
+   "event": "라라랜드",
+   "goods": "개봉 4주차 주중 현장",
+   "theater": "수원AK플라자(수원역)",
+   "region": "경기",
+   "status": "보유",
+   "link": "https://www.megabox.co.kr/event/detail?eventNo=21782",
+   "since": "2026-11-30T22:22:36+09:00"
+  },
+  {
+   "chain": "메가박스",
+   "event": "라라랜드",
+   "goods": "개봉 4주차 주중 현장",
+   "theater": "송도(트리플스트리트)",
+   "region": "인천",
+   "status": "준비중",
+   "link": "https://www.megabox.co.kr/event/detail?eventNo=21782",
+   "since": "2026-11-30T22:22:36+09:00"
+  },
+  {
+   "chain": "메가박스",
+   "event": "라라랜드",
+   "goods": "개봉 4주차 주중 현장",
+   "theater": "대전신세계아트앤사이언스",
+   "region": "대전/충청/세종",
+   "status": "보유",
+   "link": "https://www.megabox.co.kr/event/detail?eventNo=21782",
+   "since": "2026-11-30T22:22:36+09:00"
+  },
+  {
+   "chain": "메가박스",
+   "event": "라라랜드",
+   "goods": "개봉 4주차 주중 현장",
+   "theater": "대구신세계(동대구)",
+   "region": "부산/대구/경상",
+   "status": "보유",
+   "link": "https://www.megabox.co.kr/event/detail?eventNo=21782",
+   "since": "2026-11-30T22:22:36+09:00"
+  },
+  {
+   "chain": "메가박스",
    "event": "완벽한 초대",
    "goods": "개봉 1주차 주중 현장",
    "theater": "강남",
@@ -4593,6 +5043,16 @@
    "status": "보유",
    "link": "https://www.megabox.co.kr/event/detail?eventNo=21781",
    "since": "2026-11-30T11:38:53+09:00"
+  },
+  {
+   "chain": "메가박스",
+   "event": "완벽한 초대",
+   "goods": "개봉 1주차 주중 현장",
+   "theater": "분당",
+   "region": "경기",
+   "status": "준비중",
+   "link": "https://www.megabox.co.kr/event/detail?eventNo=21781",
+   "since": "2026-11-30T22:22:36+09:00"
   },
   {
    "chain": "메가박스",
@@ -5180,9 +5640,9 @@
    "goods": "개봉 1주차 현장",
    "theater": "코엑스",
    "region": "서울",
-   "status": "보유",
+   "status": "소량",
    "link": "https://www.megabox.co.kr/event/detail?eventNo=21721",
-   "since": "2026-11-26T23:20:21+09:00"
+   "since": "2026-11-30T22:22:36+09:00"
   },
   {
    "chain": "메가박스",
@@ -5240,9 +5700,9 @@
    "goods": "개봉 1주차 현장",
    "theater": "금정AK플라자",
    "region": "경기",
-   "status": "보유",
+   "status": "소량",
    "link": "https://www.megabox.co.kr/event/detail?eventNo=21721",
-   "since": "2026-11-24T15:54:22+09:00"
+   "since": "2026-11-30T22:22:36+09:00"
   },
   {
    "chain": "메가박스",
@@ -5290,9 +5750,9 @@
    "goods": "개봉 1주차 현장",
    "theater": "성남모란",
    "region": "경기",
-   "status": "보유",
+   "status": "소량",
    "link": "https://www.megabox.co.kr/event/detail?eventNo=21721",
-   "since": "2026-11-25T21:39:06+09:00"
+   "since": "2026-11-30T22:22:36+09:00"
   },
   {
    "chain": "메가박스",
@@ -5360,9 +5820,9 @@
    "goods": "개봉 1주차 현장",
    "theater": "용인테크노밸리",
    "region": "경기",
-   "status": "소량",
+   "status": "소진",
    "link": "https://www.megabox.co.kr/event/detail?eventNo=21721",
-   "since": "2026-11-29T21:29:34+09:00"
+   "since": "2026-11-30T22:22:36+09:00"
   },
   {
    "chain": "메가박스",
@@ -5370,9 +5830,9 @@
    "goods": "개봉 1주차 현장",
    "theater": "의정부민락",
    "region": "경기",
-   "status": "보유",
+   "status": "소량",
    "link": "https://www.megabox.co.kr/event/detail?eventNo=21721",
-   "since": "2026-11-25T03:49:58+09:00"
+   "since": "2026-11-30T22:22:36+09:00"
   },
   {
    "chain": "메가박스",
@@ -5440,9 +5900,9 @@
    "goods": "개봉 1주차 현장",
    "theater": "대전신세계아트앤사이언스",
    "region": "대전/충청/세종",
-   "status": "보유",
+   "status": "소량",
    "link": "https://www.megabox.co.kr/event/detail?eventNo=21721",
-   "since": "2026-11-25T03:49:58+09:00"
+   "since": "2026-11-30T22:22:36+09:00"
   },
   {
    "chain": "메가박스",
@@ -5580,9 +6040,9 @@
    "goods": "개봉 1주차 현장",
    "theater": "대구세븐밸리(칠곡)",
    "region": "부산/대구/경상",
-   "status": "보유",
+   "status": "소량",
    "link": "https://www.megabox.co.kr/event/detail?eventNo=21721",
-   "since": "2026-11-25T03:49:58+09:00"
+   "since": "2026-11-30T22:22:36+09:00"
   },
   {
    "chain": "메가박스",
@@ -5640,9 +6100,9 @@
    "goods": "개봉 1주차 현장",
    "theater": "부산대",
    "region": "부산/대구/경상",
-   "status": "보유",
+   "status": "소량",
    "link": "https://www.megabox.co.kr/event/detail?eventNo=21721",
-   "since": "2026-11-24T15:54:22+09:00"
+   "since": "2026-11-30T22:22:36+09:00"
   },
   {
    "chain": "메가박스",
@@ -5820,9 +6280,9 @@
    "goods": "개봉 4주차 주중 현장",
    "theater": "상암월드컵경기장",
    "region": "서울",
-   "status": "소량",
+   "status": "소진",
    "link": "https://www.megabox.co.kr/event/detail?eventNo=21742",
-   "since": "2026-11-29T01:22:56+09:00"
+   "since": "2026-11-30T22:22:36+09:00"
   },
   {
    "chain": "메가박스",
@@ -6490,9 +6950,9 @@
    "goods": "개봉 2주차 주중 현장",
    "theater": "남양주현대아울렛스페이스원",
    "region": "경기",
-   "status": "보유",
+   "status": "소량",
    "link": "https://www.megabox.co.kr/event/detail?eventNo=21724",
-   "since": "2026-11-23T20:11:56+09:00"
+   "since": "2026-11-30T22:22:36+09:00"
   },
   {
    "chain": "메가박스",
@@ -6610,9 +7070,9 @@
    "goods": "개봉 9주차 주중 현장",
    "theater": "상암월드컵경기장",
    "region": "서울",
-   "status": "소량",
+   "status": "소진",
    "link": "https://www.megabox.co.kr/event/detail?eventNo=21723",
-   "since": "2026-11-28T00:31:13+09:00"
+   "since": "2026-11-30T22:22:36+09:00"
   },
   {
    "chain": "메가박스",
@@ -6620,9 +7080,9 @@
    "goods": "개봉 9주차 주중 현장",
    "theater": "센트럴",
    "region": "서울",
-   "status": "소량",
+   "status": "소진",
    "link": "https://www.megabox.co.kr/event/detail?eventNo=21723",
-   "since": "2026-11-26T23:20:21+09:00"
+   "since": "2026-11-30T22:22:36+09:00"
   },
   {
    "chain": "메가박스",
@@ -6870,9 +7330,9 @@
    "goods": "개봉 9주차 주중 현장",
    "theater": "구미강동",
    "region": "부산/대구/경상",
-   "status": "소량",
+   "status": "소진",
    "link": "https://www.megabox.co.kr/event/detail?eventNo=21723",
-   "since": "2026-11-28T16:35:19+09:00"
+   "since": "2026-11-30T22:22:36+09:00"
   },
   {
    "chain": "메가박스",
@@ -7220,9 +7680,9 @@
    "goods": "개봉 3주차 주중 현장",
    "theater": "강남",
    "region": "서울",
-   "status": "보유",
+   "status": "소량",
    "link": "https://www.megabox.co.kr/event/detail?eventNo=21717",
-   "since": "2026-11-23T20:11:56+09:00"
+   "since": "2026-11-30T22:22:36+09:00"
   },
   {
    "chain": "메가박스",
@@ -7230,9 +7690,9 @@
    "goods": "개봉 3주차 주중 현장",
    "theater": "구의이스트폴",
    "region": "서울",
-   "status": "보유",
+   "status": "소량",
    "link": "https://www.megabox.co.kr/event/detail?eventNo=21717",
-   "since": "2026-11-23T20:11:56+09:00"
+   "since": "2026-11-30T22:22:36+09:00"
   },
   {
    "chain": "메가박스",
