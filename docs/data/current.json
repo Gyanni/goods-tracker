@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-04T04:55:38+09:00",
+ "updated": "2026-12-04T19:13:26+09:00",
  "mode": "live",
  "sources": {
   "메가박스": {
    "ok": true,
-   "count": 676,
-   "checked": "2026-12-04T04:55:38+09:00"
+   "count": 682,
+   "checked": "2026-12-04T19:13:26+09:00"
   },
   "CGV": {
    "ok": false,
    "error": "HTTPError: 403 Client Error: Forbidden for url: https://cgv.co.kr/api/v1/content/event/saprm/saprm/searchSaprmEvtListForPage?coCd=A420&startRow=0&listCount=50",
-   "checked": "2026-12-04T04:55:38+09:00"
+   "checked": "2026-12-04T19:13:26+09:00"
   }
  },
  "items": [
@@ -230,9 +230,9 @@
    "goods": "오리지널 티켓 Re.44",
    "theater": "홍대(아니메)",
    "region": "서울",
-   "status": "보유",
+   "status": "소량",
    "link": "https://www.megabox.co.kr/event/detail?eventNo=21776",
-   "since": "2026-12-02T08:02:48+09:00"
+   "since": "2026-12-04T19:13:26+09:00"
   },
   {
    "chain": "메가박스",
@@ -1030,9 +1030,9 @@
    "goods": "오리지널 포스터",
    "theater": "마곡",
    "region": "서울",
-   "status": "보유",
+   "status": "소량",
    "link": "https://www.megabox.co.kr/event/detail?eventNo=21754",
-   "since": "2026-11-26T23:20:21+09:00"
+   "since": "2026-12-04T19:13:26+09:00"
   },
   {
    "chain": "메가박스",
@@ -1080,9 +1080,9 @@
    "goods": "오리지널 포스터",
    "theater": "고양스타필드",
    "region": "경기",
-   "status": "보유",
+   "status": "소량",
    "link": "https://www.megabox.co.kr/event/detail?eventNo=21754",
-   "since": "2026-11-26T23:20:21+09:00"
+   "since": "2026-12-04T19:13:26+09:00"
   },
   {
    "chain": "메가박스",
@@ -1200,9 +1200,9 @@
    "goods": "오리지널 포스터",
    "theater": "대구신세계(동대구)",
    "region": "부산/대구/경상",
-   "status": "소량",
+   "status": "소진",
    "link": "https://www.megabox.co.kr/event/detail?eventNo=21754",
-   "since": "2026-12-03T03:08:49+09:00"
+   "since": "2026-12-04T19:13:26+09:00"
   },
   {
    "chain": "메가박스",
@@ -1230,9 +1230,9 @@
    "goods": "돌비 포스터",
    "theater": "상암월드컵경기장",
    "region": "서울",
-   "status": "보유",
+   "status": "소량",
    "link": "https://www.megabox.co.kr/event/detail?eventNo=21752",
-   "since": "2026-12-02T08:02:48+09:00"
+   "since": "2026-12-04T19:13:26+09:00"
   },
   {
    "chain": "메가박스",
@@ -1240,9 +1240,9 @@
    "goods": "돌비 포스터",
    "theater": "코엑스",
    "region": "서울",
-   "status": "소량",
+   "status": "소진",
    "link": "https://www.megabox.co.kr/event/detail?eventNo=21752",
-   "since": "2026-12-03T03:08:49+09:00"
+   "since": "2026-12-04T19:13:26+09:00"
   },
   {
    "chain": "메가박스",
@@ -1260,9 +1260,9 @@
    "goods": "돌비 포스터",
    "theater": "남양주현대아울렛스페이스원",
    "region": "경기",
-   "status": "보유",
+   "status": "소량",
    "link": "https://www.megabox.co.kr/event/detail?eventNo=21752",
-   "since": "2026-12-02T08:02:48+09:00"
+   "since": "2026-12-04T19:13:26+09:00"
   },
   {
    "chain": "메가박스",
@@ -1320,9 +1320,9 @@
    "goods": "돌비 포스터",
    "theater": "대전신세계아트앤사이언스",
    "region": "대전/충청/세종",
-   "status": "소량",
+   "status": "소진",
    "link": "https://www.megabox.co.kr/event/detail?eventNo=21752",
-   "since": "2026-12-04T04:55:38+09:00"
+   "since": "2026-12-04T19:13:26+09:00"
   },
   {
    "chain": "메가박스",
@@ -3666,6 +3666,56 @@
   },
   {
    "chain": "메가박스",
+   "event": "그로테스크",
+   "goods": "개봉 2주차 스페셜 현장",
+   "theater": "홍대(아니메)",
+   "region": "서울",
+   "status": "보유",
+   "link": "https://www.megabox.co.kr/event/detail?eventNo=21824",
+   "since": "2026-12-04T19:13:26+09:00"
+  },
+  {
+   "chain": "메가박스",
+   "event": "그로테스크",
+   "goods": "개봉 2주차 스페셜 현장",
+   "theater": "수원AK플라자(수원역)",
+   "region": "경기",
+   "status": "보유",
+   "link": "https://www.megabox.co.kr/event/detail?eventNo=21824",
+   "since": "2026-12-04T19:13:26+09:00"
+  },
+  {
+   "chain": "메가박스",
+   "event": "그로테스크",
+   "goods": "개봉 2주차 스페셜 현장",
+   "theater": "안산중앙",
+   "region": "경기",
+   "status": "준비중",
+   "link": "https://www.megabox.co.kr/event/detail?eventNo=21824",
+   "since": "2026-12-04T19:13:26+09:00"
+  },
+  {
+   "chain": "메가박스",
+   "event": "그로테스크",
+   "goods": "개봉 2주차 스페셜 현장",
+   "theater": "전주혁신",
+   "region": "광주/전라",
+   "status": "보유",
+   "link": "https://www.megabox.co.kr/event/detail?eventNo=21824",
+   "since": "2026-12-04T19:13:26+09:00"
+  },
+  {
+   "chain": "메가박스",
+   "event": "헝거게임 50번째 추첨의 날",
+   "goods": "플라워 포스터 굿즈 상영회",
+   "theater": "강남",
+   "region": "서울",
+   "status": "준비중",
+   "link": "https://www.megabox.co.kr/event/detail?eventNo=21816",
+   "since": "2026-12-04T19:13:26+09:00"
+  },
+  {
+   "chain": "메가박스",
    "event": "헝거게임 50번째 추첨의 날",
    "goods": "플라워 포스터 굿즈 상영회",
    "theater": "구의이스트폴",
@@ -3673,6 +3723,16 @@
    "status": "보유",
    "link": "https://www.megabox.co.kr/event/detail?eventNo=21816",
    "since": "2026-12-04T04:55:38+09:00"
+  },
+  {
+   "chain": "메가박스",
+   "event": "헝거게임 50번째 추첨의 날",
+   "goods": "플라워 포스터 굿즈 상영회",
+   "theater": "코엑스",
+   "region": "서울",
+   "status": "보유",
+   "link": "https://www.megabox.co.kr/event/detail?eventNo=21816",
+   "since": "2026-12-04T19:13:26+09:00"
   },
   {
    "chain": "메가박스",
@@ -5680,9 +5740,9 @@
    "goods": "개봉 1주차 주중 현장",
    "theater": "사상",
    "region": "부산/대구/경상",
-   "status": "보유",
+   "status": "소량",
    "link": "https://www.megabox.co.kr/event/detail?eventNo=21795",
-   "since": "2026-12-01T13:09:53+09:00"
+   "since": "2026-12-04T19:13:26+09:00"
   },
   {
    "chain": "메가박스",
