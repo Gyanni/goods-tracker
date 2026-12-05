@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-05T04:24:40+09:00",
+ "updated": "2026-12-05T11:02:01+09:00",
  "mode": "live",
  "sources": {
   "메가박스": {
    "ok": true,
-   "count": 687,
-   "checked": "2026-12-05T04:24:40+09:00"
+   "count": 689,
+   "checked": "2026-12-05T11:02:01+09:00"
   },
   "CGV": {
    "ok": false,
    "error": "HTTPError: 403 Client Error: Forbidden for url: https://cgv.co.kr/api/v1/content/event/saprm/saprm/searchSaprmEvtListForPage?coCd=A420&startRow=0&listCount=50",
-   "checked": "2026-12-05T04:24:40+09:00"
+   "checked": "2026-12-05T11:02:01+09:00"
   }
  },
  "items": [
@@ -3718,6 +3718,16 @@
    "chain": "메가박스",
    "event": "그로테스크",
    "goods": "개봉 2주차 스페셜 현장",
+   "theater": "청주사창",
+   "region": "대전/충청/세종",
+   "status": "보유",
+   "link": "https://www.megabox.co.kr/event/detail?eventNo=21824",
+   "since": "2026-12-05T11:02:01+09:00"
+  },
+  {
+   "chain": "메가박스",
+   "event": "그로테스크",
+   "goods": "개봉 2주차 스페셜 현장",
    "theater": "청주터미널",
    "region": "대전/충청/세종",
    "status": "보유",
@@ -5423,6 +5433,16 @@
    "status": "보유",
    "link": "https://www.megabox.co.kr/event/detail?eventNo=21796",
    "since": "2026-12-01T13:09:53+09:00"
+  },
+  {
+   "chain": "메가박스",
+   "event": "머지않아, 이별입니다",
+   "goods": "개봉 1주차 주중 현장",
+   "theater": "송도(트리플스트리트)",
+   "region": "인천",
+   "status": "보유",
+   "link": "https://www.megabox.co.kr/event/detail?eventNo=21796",
+   "since": "2026-12-05T11:02:01+09:00"
   },
   {
    "chain": "메가박스",
