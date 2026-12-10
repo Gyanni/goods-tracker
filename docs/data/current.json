@@ -1,19 +1,439 @@
 {
- "updated": "2026-12-10T03:50:22+09:00",
+ "updated": "2026-12-10T17:13:01+09:00",
  "mode": "live",
  "sources": {
   "메가박스": {
    "ok": true,
-   "count": 383,
-   "checked": "2026-12-10T03:50:22+09:00"
+   "count": 427,
+   "checked": "2026-12-10T17:13:01+09:00"
   },
   "CGV": {
    "ok": false,
    "error": "HTTPError: 403 Client Error: Forbidden for url: https://cgv.co.kr/api/v1/content/event/saprm/saprm/searchSaprmEvtListForPage?coCd=A420&startRow=0&listCount=50",
-   "checked": "2026-12-10T03:50:22+09:00"
+   "checked": "2026-12-10T17:13:01+09:00"
   }
  },
  "items": [
+  {
+   "chain": "메가박스",
+   "event": "극장판 치이카와: 인어 섬의 비밀",
+   "goods": "오리지널 티켓 THANKS TO",
+   "theater": "강동",
+   "region": "서울",
+   "status": "준비중",
+   "link": "https://www.megabox.co.kr/event/detail?eventNo=21866",
+   "since": "2026-12-10T17:13:01+09:00"
+  },
+  {
+   "chain": "메가박스",
+   "event": "극장판 치이카와: 인어 섬의 비밀",
+   "goods": "오리지널 티켓 THANKS TO",
+   "theater": "군자",
+   "region": "서울",
+   "status": "준비중",
+   "link": "https://www.megabox.co.kr/event/detail?eventNo=21866",
+   "since": "2026-12-10T17:13:01+09:00"
+  },
+  {
+   "chain": "메가박스",
+   "event": "극장판 치이카와: 인어 섬의 비밀",
+   "goods": "오리지널 티켓 THANKS TO",
+   "theater": "상봉",
+   "region": "서울",
+   "status": "보유",
+   "link": "https://www.megabox.co.kr/event/detail?eventNo=21866",
+   "since": "2026-12-10T17:13:01+09:00"
+  },
+  {
+   "chain": "메가박스",
+   "event": "극장판 치이카와: 인어 섬의 비밀",
+   "goods": "오리지널 티켓 THANKS TO",
+   "theater": "센트럴",
+   "region": "서울",
+   "status": "준비중",
+   "link": "https://www.megabox.co.kr/event/detail?eventNo=21866",
+   "since": "2026-12-10T17:13:01+09:00"
+  },
+  {
+   "chain": "메가박스",
+   "event": "극장판 치이카와: 인어 섬의 비밀",
+   "goods": "오리지널 티켓 THANKS TO",
+   "theater": "김포한강신도시",
+   "region": "경기",
+   "status": "보유",
+   "link": "https://www.megabox.co.kr/event/detail?eventNo=21866",
+   "since": "2026-12-10T17:13:01+09:00"
+  },
+  {
+   "chain": "메가박스",
+   "event": "극장판 치이카와: 인어 섬의 비밀",
+   "goods": "오리지널 티켓 THANKS TO",
+   "theater": "동탄",
+   "region": "경기",
+   "status": "보유",
+   "link": "https://www.megabox.co.kr/event/detail?eventNo=21866",
+   "since": "2026-12-10T17:13:01+09:00"
+  },
+  {
+   "chain": "메가박스",
+   "event": "극장판 치이카와: 인어 섬의 비밀",
+   "goods": "오리지널 티켓 THANKS TO",
+   "theater": "동탄역",
+   "region": "경기",
+   "status": "보유",
+   "link": "https://www.megabox.co.kr/event/detail?eventNo=21866",
+   "since": "2026-12-10T17:13:01+09:00"
+  },
+  {
+   "chain": "메가박스",
+   "event": "극장판 치이카와: 인어 섬의 비밀",
+   "goods": "오리지널 티켓 THANKS TO",
+   "theater": "미사강변(하남종합운동장)",
+   "region": "경기",
+   "status": "준비중",
+   "link": "https://www.megabox.co.kr/event/detail?eventNo=21866",
+   "since": "2026-12-10T17:13:01+09:00"
+  },
+  {
+   "chain": "메가박스",
+   "event": "극장판 치이카와: 인어 섬의 비밀",
+   "goods": "오리지널 티켓 THANKS TO",
+   "theater": "별내",
+   "region": "경기",
+   "status": "보유",
+   "link": "https://www.megabox.co.kr/event/detail?eventNo=21866",
+   "since": "2026-12-10T17:13:01+09:00"
+  },
+  {
+   "chain": "메가박스",
+   "event": "극장판 치이카와: 인어 섬의 비밀",
+   "goods": "오리지널 티켓 THANKS TO",
+   "theater": "부천스타필드시티",
+   "region": "경기",
+   "status": "보유",
+   "link": "https://www.megabox.co.kr/event/detail?eventNo=21866",
+   "since": "2026-12-10T17:13:01+09:00"
+  },
+  {
+   "chain": "메가박스",
+   "event": "극장판 치이카와: 인어 섬의 비밀",
+   "goods": "오리지널 티켓 THANKS TO",
+   "theater": "분당",
+   "region": "경기",
+   "status": "준비중",
+   "link": "https://www.megabox.co.kr/event/detail?eventNo=21866",
+   "since": "2026-12-10T17:13:01+09:00"
+  },
+  {
+   "chain": "메가박스",
+   "event": "극장판 치이카와: 인어 섬의 비밀",
+   "goods": "오리지널 티켓 THANKS TO",
+   "theater": "수원",
+   "region": "경기",
+   "status": "준비중",
+   "link": "https://www.megabox.co.kr/event/detail?eventNo=21866",
+   "since": "2026-12-10T17:13:01+09:00"
+  },
+  {
+   "chain": "메가박스",
+   "event": "극장판 치이카와: 인어 섬의 비밀",
+   "goods": "오리지널 티켓 THANKS TO",
+   "theater": "수원스타필드",
+   "region": "경기",
+   "status": "보유",
+   "link": "https://www.megabox.co.kr/event/detail?eventNo=21866",
+   "since": "2026-12-10T17:13:01+09:00"
+  },
+  {
+   "chain": "메가박스",
+   "event": "극장판 치이카와: 인어 섬의 비밀",
+   "goods": "오리지널 티켓 THANKS TO",
+   "theater": "시흥정왕",
+   "region": "경기",
+   "status": "보유",
+   "link": "https://www.megabox.co.kr/event/detail?eventNo=21866",
+   "since": "2026-12-10T17:13:01+09:00"
+  },
+  {
+   "chain": "메가박스",
+   "event": "극장판 치이카와: 인어 섬의 비밀",
+   "goods": "오리지널 티켓 THANKS TO",
+   "theater": "용인테크노밸리",
+   "region": "경기",
+   "status": "보유",
+   "link": "https://www.megabox.co.kr/event/detail?eventNo=21866",
+   "since": "2026-12-10T17:13:01+09:00"
+  },
+  {
+   "chain": "메가박스",
+   "event": "극장판 치이카와: 인어 섬의 비밀",
+   "goods": "오리지널 티켓 THANKS TO",
+   "theater": "파주금촌",
+   "region": "경기",
+   "status": "보유",
+   "link": "https://www.megabox.co.kr/event/detail?eventNo=21866",
+   "since": "2026-12-10T17:13:01+09:00"
+  },
+  {
+   "chain": "메가박스",
+   "event": "극장판 치이카와: 인어 섬의 비밀",
+   "goods": "오리지널 티켓 THANKS TO",
+   "theater": "평내호평역(구.남양주)",
+   "region": "경기",
+   "status": "보유",
+   "link": "https://www.megabox.co.kr/event/detail?eventNo=21866",
+   "since": "2026-12-10T17:13:01+09:00"
+  },
+  {
+   "chain": "메가박스",
+   "event": "극장판 치이카와: 인어 섬의 비밀",
+   "goods": "오리지널 티켓 THANKS TO",
+   "theater": "인천논현",
+   "region": "인천",
+   "status": "준비중",
+   "link": "https://www.megabox.co.kr/event/detail?eventNo=21866",
+   "since": "2026-12-10T17:13:01+09:00"
+  },
+  {
+   "chain": "메가박스",
+   "event": "극장판 치이카와: 인어 섬의 비밀",
+   "goods": "오리지널 티켓 THANKS TO",
+   "theater": "인천학익(시티오씨엘)",
+   "region": "인천",
+   "status": "준비중",
+   "link": "https://www.megabox.co.kr/event/detail?eventNo=21866",
+   "since": "2026-12-10T17:13:01+09:00"
+  },
+  {
+   "chain": "메가박스",
+   "event": "극장판 치이카와: 인어 섬의 비밀",
+   "goods": "오리지널 티켓 THANKS TO",
+   "theater": "공주",
+   "region": "대전/충청/세종",
+   "status": "보유",
+   "link": "https://www.megabox.co.kr/event/detail?eventNo=21866",
+   "since": "2026-12-10T17:13:01+09:00"
+  },
+  {
+   "chain": "메가박스",
+   "event": "극장판 치이카와: 인어 섬의 비밀",
+   "goods": "오리지널 티켓 THANKS TO",
+   "theater": "대전현대프리미엄아울렛",
+   "region": "대전/충청/세종",
+   "status": "보유",
+   "link": "https://www.megabox.co.kr/event/detail?eventNo=21866",
+   "since": "2026-12-10T17:13:01+09:00"
+  },
+  {
+   "chain": "메가박스",
+   "event": "극장판 치이카와: 인어 섬의 비밀",
+   "goods": "오리지널 티켓 THANKS TO",
+   "theater": "세종(조치원)",
+   "region": "대전/충청/세종",
+   "status": "보유",
+   "link": "https://www.megabox.co.kr/event/detail?eventNo=21866",
+   "since": "2026-12-10T17:13:01+09:00"
+  },
+  {
+   "chain": "메가박스",
+   "event": "극장판 치이카와: 인어 섬의 비밀",
+   "goods": "오리지널 티켓 THANKS TO",
+   "theater": "세종나성",
+   "region": "대전/충청/세종",
+   "status": "보유",
+   "link": "https://www.megabox.co.kr/event/detail?eventNo=21866",
+   "since": "2026-12-10T17:13:01+09:00"
+  },
+  {
+   "chain": "메가박스",
+   "event": "극장판 치이카와: 인어 섬의 비밀",
+   "goods": "오리지널 티켓 THANKS TO",
+   "theater": "충주연수",
+   "region": "대전/충청/세종",
+   "status": "보유",
+   "link": "https://www.megabox.co.kr/event/detail?eventNo=21866",
+   "since": "2026-12-10T17:13:01+09:00"
+  },
+  {
+   "chain": "메가박스",
+   "event": "극장판 치이카와: 인어 섬의 비밀",
+   "goods": "오리지널 티켓 THANKS TO",
+   "theater": "경산하양",
+   "region": "부산/대구/경상",
+   "status": "보유",
+   "link": "https://www.megabox.co.kr/event/detail?eventNo=21866",
+   "since": "2026-12-10T17:13:01+09:00"
+  },
+  {
+   "chain": "메가박스",
+   "event": "극장판 치이카와: 인어 섬의 비밀",
+   "goods": "오리지널 티켓 THANKS TO",
+   "theater": "대구이시아",
+   "region": "부산/대구/경상",
+   "status": "보유",
+   "link": "https://www.megabox.co.kr/event/detail?eventNo=21866",
+   "since": "2026-12-10T17:13:01+09:00"
+  },
+  {
+   "chain": "메가박스",
+   "event": "극장판 치이카와: 인어 섬의 비밀",
+   "goods": "오리지널 티켓 THANKS TO",
+   "theater": "대구프리미엄만경관",
+   "region": "부산/대구/경상",
+   "status": "보유",
+   "link": "https://www.megabox.co.kr/event/detail?eventNo=21866",
+   "since": "2026-12-10T17:13:01+09:00"
+  },
+  {
+   "chain": "메가박스",
+   "event": "극장판 치이카와: 인어 섬의 비밀",
+   "goods": "오리지널 티켓 THANKS TO",
+   "theater": "덕천",
+   "region": "부산/대구/경상",
+   "status": "보유",
+   "link": "https://www.megabox.co.kr/event/detail?eventNo=21866",
+   "since": "2026-12-10T17:13:01+09:00"
+  },
+  {
+   "chain": "메가박스",
+   "event": "극장판 치이카와: 인어 섬의 비밀",
+   "goods": "오리지널 티켓 THANKS TO",
+   "theater": "마산(경남대)",
+   "region": "부산/대구/경상",
+   "status": "준비중",
+   "link": "https://www.megabox.co.kr/event/detail?eventNo=21866",
+   "since": "2026-12-10T17:13:01+09:00"
+  },
+  {
+   "chain": "메가박스",
+   "event": "극장판 치이카와: 인어 섬의 비밀",
+   "goods": "오리지널 티켓 THANKS TO",
+   "theater": "삼천포",
+   "region": "부산/대구/경상",
+   "status": "보유",
+   "link": "https://www.megabox.co.kr/event/detail?eventNo=21866",
+   "since": "2026-12-10T17:13:01+09:00"
+  },
+  {
+   "chain": "메가박스",
+   "event": "극장판 치이카와: 인어 섬의 비밀",
+   "goods": "오리지널 티켓 THANKS TO",
+   "theater": "서면대한",
+   "region": "부산/대구/경상",
+   "status": "보유",
+   "link": "https://www.megabox.co.kr/event/detail?eventNo=21866",
+   "since": "2026-12-10T17:13:01+09:00"
+  },
+  {
+   "chain": "메가박스",
+   "event": "극장판 치이카와: 인어 섬의 비밀",
+   "goods": "오리지널 티켓 THANKS TO",
+   "theater": "양산",
+   "region": "부산/대구/경상",
+   "status": "보유",
+   "link": "https://www.megabox.co.kr/event/detail?eventNo=21866",
+   "since": "2026-12-10T17:13:01+09:00"
+  },
+  {
+   "chain": "메가박스",
+   "event": "극장판 치이카와: 인어 섬의 비밀",
+   "goods": "오리지널 티켓 THANKS TO",
+   "theater": "광주상무",
+   "region": "광주/전라",
+   "status": "보유",
+   "link": "https://www.megabox.co.kr/event/detail?eventNo=21866",
+   "since": "2026-12-10T17:13:01+09:00"
+  },
+  {
+   "chain": "메가박스",
+   "event": "극장판 치이카와: 인어 섬의 비밀",
+   "goods": "오리지널 티켓 THANKS TO",
+   "theater": "광주하남",
+   "region": "광주/전라",
+   "status": "보유",
+   "link": "https://www.megabox.co.kr/event/detail?eventNo=21866",
+   "since": "2026-12-10T17:13:01+09:00"
+  },
+  {
+   "chain": "메가박스",
+   "event": "극장판 치이카와: 인어 섬의 비밀",
+   "goods": "오리지널 티켓 THANKS TO",
+   "theater": "순천",
+   "region": "광주/전라",
+   "status": "보유",
+   "link": "https://www.megabox.co.kr/event/detail?eventNo=21866",
+   "since": "2026-12-10T17:13:01+09:00"
+  },
+  {
+   "chain": "메가박스",
+   "event": "극장판 치이카와: 인어 섬의 비밀",
+   "goods": "오리지널 티켓 THANKS TO",
+   "theater": "여수웅천",
+   "region": "광주/전라",
+   "status": "준비중",
+   "link": "https://www.megabox.co.kr/event/detail?eventNo=21866",
+   "since": "2026-12-10T17:13:01+09:00"
+  },
+  {
+   "chain": "메가박스",
+   "event": "극장판 치이카와: 인어 섬의 비밀",
+   "goods": "오리지널 티켓 THANKS TO",
+   "theater": "전주객사",
+   "region": "광주/전라",
+   "status": "보유",
+   "link": "https://www.megabox.co.kr/event/detail?eventNo=21866",
+   "since": "2026-12-10T17:13:01+09:00"
+  },
+  {
+   "chain": "메가박스",
+   "event": "극장판 치이카와: 인어 섬의 비밀",
+   "goods": "오리지널 티켓 THANKS TO",
+   "theater": "첨단",
+   "region": "광주/전라",
+   "status": "보유",
+   "link": "https://www.megabox.co.kr/event/detail?eventNo=21866",
+   "since": "2026-12-10T17:13:01+09:00"
+  },
+  {
+   "chain": "메가박스",
+   "event": "극장판 치이카와: 인어 섬의 비밀",
+   "goods": "오리지널 티켓 THANKS TO",
+   "theater": "남춘천",
+   "region": "강원",
+   "status": "준비중",
+   "link": "https://www.megabox.co.kr/event/detail?eventNo=21866",
+   "since": "2026-12-10T17:13:01+09:00"
+  },
+  {
+   "chain": "메가박스",
+   "event": "극장판 치이카와: 인어 섬의 비밀",
+   "goods": "오리지널 티켓 THANKS TO",
+   "theater": "춘천석사",
+   "region": "강원",
+   "status": "보유",
+   "link": "https://www.megabox.co.kr/event/detail?eventNo=21866",
+   "since": "2026-12-10T17:13:01+09:00"
+  },
+  {
+   "chain": "메가박스",
+   "event": "극장판 치이카와: 인어 섬의 비밀",
+   "goods": "오리지널 티켓 THANKS TO",
+   "theater": "제주서귀포",
+   "region": "제주",
+   "status": "보유",
+   "link": "https://www.megabox.co.kr/event/detail?eventNo=21866",
+   "since": "2026-12-10T17:13:01+09:00"
+  },
+  {
+   "chain": "메가박스",
+   "event": "극장판 치이카와: 인어 섬의 비밀",
+   "goods": "오리지널 티켓 THANKS TO",
+   "theater": "제주아라",
+   "region": "제주",
+   "status": "준비중",
+   "link": "https://www.megabox.co.kr/event/detail?eventNo=21866",
+   "since": "2026-12-10T17:13:01+09:00"
+  },
   {
    "chain": "메가박스",
    "event": "미지와의 조우: 감독판",
@@ -48,11 +468,21 @@
    "chain": "메가박스",
    "event": "미지와의 조우: 감독판",
    "goods": "오리지널 티켓북",
+   "theater": "상암월드컵경기장",
+   "region": "서울",
+   "status": "보유",
+   "link": "https://www.megabox.co.kr/event/detail?eventNo=21855",
+   "since": "2026-12-10T17:13:01+09:00"
+  },
+  {
+   "chain": "메가박스",
+   "event": "미지와의 조우: 감독판",
+   "goods": "오리지널 티켓북",
    "theater": "코엑스",
    "region": "서울",
-   "status": "준비중",
+   "status": "보유",
    "link": "https://www.megabox.co.kr/event/detail?eventNo=21855",
-   "since": "2026-12-10T03:50:22+09:00"
+   "since": "2026-12-10T17:13:01+09:00"
   },
   {
    "chain": "메가박스",
@@ -1040,9 +1470,9 @@
    "goods": "오리지널 티켓 Re.44",
    "theater": "광주상무",
    "region": "광주/전라",
-   "status": "보유",
+   "status": "소량",
    "link": "https://www.megabox.co.kr/event/detail?eventNo=21776",
-   "since": "2026-11-28T00:31:13+09:00"
+   "since": "2026-12-10T17:13:01+09:00"
   },
   {
    "chain": "메가박스",
@@ -1240,9 +1670,9 @@
    "goods": "오리지널 포스터",
    "theater": "고양스타필드",
    "region": "경기",
-   "status": "소량",
+   "status": "소진",
    "link": "https://www.megabox.co.kr/event/detail?eventNo=21754",
-   "since": "2026-12-04T19:13:26+09:00"
+   "since": "2026-12-10T17:13:01+09:00"
   },
   {
    "chain": "메가박스",
@@ -2280,9 +2710,9 @@
    "goods": "개봉 4주차 주중 현장",
    "theater": "코엑스",
    "region": "서울",
-   "status": "준비중",
+   "status": "보유",
    "link": "https://www.megabox.co.kr/event/detail?eventNo=21850",
-   "since": "2026-12-08T16:35:34+09:00"
+   "since": "2026-12-10T17:13:01+09:00"
   },
   {
    "chain": "메가박스",
@@ -2343,6 +2773,16 @@
    "status": "보유",
    "link": "https://www.megabox.co.kr/event/detail?eventNo=21850",
    "since": "2026-12-09T04:45:05+09:00"
+  },
+  {
+   "chain": "메가박스",
+   "event": "영화 뱅드림! 아베 무지카 프리마 오로라",
+   "goods": "개봉 4주차 주중 현장",
+   "theater": "대전중앙로",
+   "region": "대전/충청/세종",
+   "status": "보유",
+   "link": "https://www.megabox.co.kr/event/detail?eventNo=21850",
+   "since": "2026-12-10T17:13:01+09:00"
   },
   {
    "chain": "메가박스",
